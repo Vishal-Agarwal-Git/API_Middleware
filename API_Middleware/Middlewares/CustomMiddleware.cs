@@ -11,7 +11,9 @@
         public async Task InvokeAsync(HttpContext httpContext)
         {
             var firstStep = "FirstStep";
-            await _next(httpContext);   // pass the request to next middleware  
+
+            await _next(httpContext);   // pass the request to next middleware      
+
             var secondStep = "SecondStep";
         }
     }
